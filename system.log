@@ -74,3 +74,4 @@ add health check endpoint - Thu Feb 26 16:31:13 SEAST 2026
 fix concurrency issue in queue - Thu Feb 26 16:31:16 SEAST 2026
 improve background worker stability - Thu Feb 26 16:31:19 SEAST 2026
 improve background worker stability - Thu Feb 26 16:31:22 SEAST 2026
+add validation to request schema - Thu Feb 26 16:31:24 SEAST 2026
