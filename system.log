@@ -77,3 +77,4 @@ improve background worker stability - Thu Feb 26 16:31:22 SEAST 2026
 add validation to request schema - Thu Feb 26 16:31:24 SEAST 2026
 add validation to request schema - Thu Feb 26 16:31:25 SEAST 2026
 refine retry mechanism - Thu Feb 26 16:31:27 SEAST 2026
+optimize memory usage - Thu Feb 26 16:31:28 SEAST 2026
