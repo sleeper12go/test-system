@@ -43,3 +43,4 @@ enhance logging strategy - Thu Feb 26 16:29:57 SEAST 2026
 refactor auth middleware - Thu Feb 26 16:30:00 SEAST 2026
 update configuration loader - Thu Feb 26 16:30:03 SEAST 2026
 improve response normalization - Thu Feb 26 16:30:04 SEAST 2026
+add validation to request schema - Thu Feb 26 16:30:06 SEAST 2026
