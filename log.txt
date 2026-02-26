@@ -89,3 +89,4 @@ update README - Thu Feb 26 16:08:03 SEAST 2026
 add feature - Thu Feb 26 16:08:06 SEAST 2026
 fix bug - Thu Feb 26 16:08:10 SEAST 2026
 improve UI - Thu Feb 26 16:08:12 SEAST 2026
+update logic - Thu Feb 26 16:08:14 SEAST 2026
