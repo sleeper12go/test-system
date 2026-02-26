@@ -60,3 +60,4 @@ remove unused code - Thu Feb 26 16:06:53 SEAST 2026
 fix bug - Thu Feb 26 16:06:55 SEAST 2026
 clean code - Thu Feb 26 16:06:59 SEAST 2026
 improve UI - Thu Feb 26 16:07:00 SEAST 2026
+update README - Thu Feb 26 16:07:02 SEAST 2026
