@@ -70,3 +70,4 @@ add health check endpoint - Thu Feb 26 16:31:01 SEAST 2026
 refine retry mechanism - Thu Feb 26 16:31:04 SEAST 2026
 fix concurrency issue in queue - Thu Feb 26 16:31:07 SEAST 2026
 improve response normalization - Thu Feb 26 16:31:11 SEAST 2026
+add health check endpoint - Thu Feb 26 16:31:13 SEAST 2026
