@@ -61,3 +61,4 @@ add health check endpoint - Thu Feb 26 16:30:38 SEAST 2026
 update configuration loader - Thu Feb 26 16:30:39 SEAST 2026
 improve modular structure - Thu Feb 26 16:30:42 SEAST 2026
 improve background worker stability - Thu Feb 26 16:30:44 SEAST 2026
+optimize memory usage - Thu Feb 26 16:30:47 SEAST 2026
